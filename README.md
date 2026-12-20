@@ -10,13 +10,13 @@ B.Tech CSE · India · Full-stack developer · AI product builder
 I build products from idea to deployment, spanning frontend engineering, backend systems, databases, and AI integration.
 
 My focus is AI SaaS, automation, and reliable full-stack systems, with attention to both the product experience and the engineering behind it.
-⚡ Developer status
-Focus	Current direction
-🚧 Building	EVOQ · FXCGO
-🧠 Exploring	AI agents · Rust · LLM fine-tuning
-🛠️ Engineering	APIs · real-time workflows · scalable data models
-🤝 Available for	Founding-team roles · freelance · open source
-🚀 Featured projects
+-Developer status
+-Focus	Current direction
+-Building	EVOQ · FXCGO
+-Exploring	AI agents · Rust · LLM fine-tuning
+-Engineering	APIs · real-time workflows · scalable data models
+-Available for	Founding-team roles · freelance · open source
+Featured projects
 <table width="100%"><tr><td width="50%" valign="top">
   <a href="https://github.com/sumit1004/EVOQ"><img src="https://capsule-render.vercel.app/api?type=rect&amp;height=163&amp;color=0%3A0C1834%2C100%3A4C1D95&amp;text=EVOQ&amp;fontColor=F8FAFC&amp;fontSize=58&amp;fontAlignY=37&amp;desc=ESPORTS+PLATFORM&amp;descAlignY=72&amp;descSize=22" alt="EVOQ repository card" width="100%"/></a>
   <p>Professional network and operations platform for esports, including tournament brackets, scoring, and verified player achievements.</p>
