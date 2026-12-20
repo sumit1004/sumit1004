@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 22 22" width="22" height="22" role="img" aria-labelledby="title">
+<title id="title">folder</title>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+
+</defs>
+
+<g shape-rendering="crispEdges"><path d="M1 4h7l2 2h11v13H1z" fill="#a0642d"/><path d="M2 3h6l2 2h10v13H2z" fill="#ffaf55"/><path d="M4 6h14v10H4z" fill="#fff2d0"/><path d="M1 8h20v10H1z" fill="#ffbe5c"/><path d="M1 8h20v2H1z" fill="#ffdb88"/><path d="M15 12h4v2h-4z" fill="#dc8333"/></g>
+
+</svg>
